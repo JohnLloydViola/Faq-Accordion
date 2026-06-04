@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --font-size-p:1rem;
+  --color-p: hsl(292, 16%, 49%);
+  --line-height-p:1.5;
+  --font-size-qtitle:0.75rem;
+  --bg-color:hsl(275, 100%, 97%);
+  --color-white: hsl(0, 100%, 100%);
+  --purple: #ad28eb;
+}
+
+@font-face {
+  src: url("fonts/workSans-variableFont_wght.ttf");
+  font-family: "Work Sans";
+}
+
+body {
+  font-family: "Work Sans", sans-serif;
+  background-color: var(--bg-color);
+}
+
+.header-bg-img {
+  width:100%;
+  height:15.625rem;
+  position: relative;
+}
+
+.header-img {
+  width:100%;
+  height:100%;
+  object-fit: cover;
+}
+
+.faq-content {
+  position: absolute;
+  top:8.3rem;
+  left:50%;
+  transform: translateX(-50%);
+  width:40%;
+  background-color:var(--color-white);
+  padding: 2rem;
+  border-radius: 0.625rem;
+}
+
+.faq-content h1 {
+  font-size: 2.813rem;
+  font-weight:700;
+}
+
+.title {
+  display:flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.faq-questions {
+  padding: 1.563rem 0;
+}
+
+
+.question-title {
+  display:flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--font-size-qtitle);
+  
+}
+
+.question-desc{
+  font-size: var(--font-size-p);
+  padding: 10px 0;
+  color:var(--color-p);
+  line-height:var(--line-height-p);
+}
+
+hr {
+   margin: 1.563rem 0;
+   opacity:0.2;
+}
+
+
+.expand-button {
+  border:none;
+  background:none;
+  cursor:pointer;
+}
+
+
+
+/* Animations and hover states */
+.question-title h2:hover {
+  color:var(--purple);
+  cursor:pointer;
+
+}
+
+
